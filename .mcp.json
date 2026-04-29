@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "super-productivity": {
+      "command": "/mnt/c/Users/natha/.local/bin/uv.exe",
+      "args": ["run", "python", "server.py"],
+      "cwd": "/mnt/c/Users/natha/Development/projects/super-productivity-claude"
+    }
+  }
+}
