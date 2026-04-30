@@ -4,6 +4,11 @@
       "command": "/mnt/c/Users/natha/.local/bin/uv.exe",
       "args": ["run", "python", "server.py"],
       "cwd": "/mnt/c/Users/natha/Development/projects/super-productivity-claude"
+    },
+    "mochi-cards": {
+      "command": "/mnt/c/Users/natha/.local/bin/uv.exe",
+      "args": ["run", "--env-file", ".env", "python", "mochi_server.py"],
+      "cwd": "/mnt/c/Users/natha/Development/projects/super-productivity-claude"
     }
   }
 }
